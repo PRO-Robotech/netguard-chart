@@ -52,7 +52,7 @@ spec:
               id: name-link
             {{ if .Values.webResources.displayNamespaceAlias }}
               text: |
-                {reqsJsonPath[0]['.additionalReqsData.0.items[?(@.metadata.name=="{reqsJsonPath[0][".metadata.namespace"]}")].metadata.labels.alias']['-']}
+                {reqsJsonPath[0]['.additionalReqsData.0.items[?(@.metadata.name=="{reqsJsonPath[0][".metadata.namespace"]}")].spec.alias']['-']}
             {{ else }}
               text: "{reqsJsonPath[0]['.namespace']['-']}"
             {{ end }}
@@ -130,7 +130,7 @@ spec:
               id: name-link
             {{ if .Values.webResources.displayNamespaceAlias }}
               text: |
-                {reqsJsonPath[0]['.additionalReqsData.0.items[?(@.metadata.name=="{reqsJsonPath[0][".metadata.namespace"]}")].metadata.labels.alias']['-']}
+                {reqsJsonPath[0]['.additionalReqsData.0.items[?(@.metadata.name=="{reqsJsonPath[0][".metadata.namespace"]}")].spec.alias']['-']}
             {{ else }}
               text: "{reqsJsonPath[0]['.namespace']['-']}"
             {{ end }}

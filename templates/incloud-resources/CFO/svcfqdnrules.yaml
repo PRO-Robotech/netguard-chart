@@ -55,8 +55,7 @@ spec:
               keysToLabel:
                 {{ .Values.webResources.namespaceSelectorLabelPath | toYaml | nindent 16 }}
               keysToValue:
-                - metadata
-                - name
+                {{ .Values.webResources.namespaceSelectorValuePath | toYaml | nindent 16 }}
               valueUri: "{{ .Values.webResources.namespaceValueUri }}"
             type: listInput
         type: object
@@ -83,8 +82,7 @@ spec:
                   keysToLabel:
                     {{ .Values.webResources.namespaceSelectorLabelPath | toYaml | nindent 20 }}
                   keysToValue:
-                    - metadata
-                    - name
+                    {{ .Values.webResources.namespaceSelectorValuePath | toYaml | nindent 20 }}
                   mode: tag
                   valueUri: "{{ .Values.webResources.namespaceValueUri }}"
                 type: listInput

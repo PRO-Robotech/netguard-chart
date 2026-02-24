@@ -521,6 +521,9 @@ webResources:
   namespaceSelectorLabelPath:
     - metadata
     - name
+  namespaceSelectorValuePath:
+    - metadata
+    - name
 
   # If you set display namespace alias, your NS must contain filed .metadata.labels.alias
   displayNamespaceAlias: true

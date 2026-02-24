@@ -51,32 +51,32 @@
     {{ if .items.hosts }}
     - key: hbf-hosts
       label: Hosts
-      link: "/{1}/{cluster}/{namespace}/api-table/netguard.sgroups.io/v1beta1/hosts?resources=/v1/namespaces"
+      link: "/{1}/{cluster}/{namespace}/api-table/netguard.sgroups.io/v1beta1/hosts?resources=/in-cloud.io/v1alpha1/xnamespaces"
     {{ end }}
     {{ if .items.networks }}
     - key: hbf-networks
       label: Networks
-      link: "/{1}/{cluster}/{namespace}/api-table/netguard.sgroups.io/v1beta1/networks?resources=/v1/namespaces"
+      link: "/{1}/{cluster}/{namespace}/api-table/netguard.sgroups.io/v1beta1/networks?resources=/in-cloud.io/v1alpha1/xnamespaces"
     {{ end }}
     {{ if .items.addressgroups }}
     - key: hbf-addressgroups
       label: AddressGroups
-      link: "/{1}/{cluster}/{namespace}/api-table/netguard.sgroups.io/v1beta1/addressgroups?resources=/v1/namespaces"
+      link: "/{1}/{cluster}/{namespace}/api-table/netguard.sgroups.io/v1beta1/addressgroups?resources=/in-cloud.io/v1alpha1/xnamespaces"
     {{ end }}
     {{ if .items.services }}
     - key: hbf-services
       label: Services
-      link: "/{1}/{cluster}/{namespace}/api-table/netguard.sgroups.io/v1beta1/services?resources=/v1/namespaces"
+      link: "/{1}/{cluster}/{namespace}/api-table/netguard.sgroups.io/v1beta1/services?resources=/in-cloud.io/v1alpha1/xnamespaces"
     {{ end }}
     {{ if .items.svcsvcrules }}
     - key: hbf-svcsvcrules
       label: SvcSvcRules
-      link: "/{1}/{cluster}/{namespace}/api-table/netguard.sgroups.io/v1beta1/svcsvcrules?resources=/v1/namespaces"
+      link: "/{1}/{cluster}/{namespace}/api-table/netguard.sgroups.io/v1beta1/svcsvcrules?resources=/in-cloud.io/v1alpha1/xnamespaces"
     {{ end }}
     {{ if .items.svcfqdnrules }}
     - key: hbf-svcfqdnrules
       label: SvcFqdnRules
-      link: "/{1}/{cluster}/{namespace}/api-table/netguard.sgroups.io/v1beta1/svcfqdnrules?resources=/v1/namespaces"
+      link: "/{1}/{cluster}/{namespace}/api-table/netguard.sgroups.io/v1beta1/svcfqdnrules?resources=/in-cloud.io/v1alpha1/xnamespaces"
     {{ end }}
     {{ with .extraItems }}
       {{ . | toYaml | nindent 4 }}
@@ -92,22 +92,22 @@
     {{ if .items.hostbindings }}
     - key: hbf-hostbindings
       label: HostBindings
-      link: "/{1}/{cluster}/{namespace}/api-table/netguard.sgroups.io/v1beta1/hostbindings?resources=/v1/namespaces"
+      link: "/{1}/{cluster}/{namespace}/api-table/netguard.sgroups.io/v1beta1/hostbindings?resources=/in-cloud.io/v1alpha1/xnamespaces"
     {{ end }}
     {{ if .items.networkbindings }}
     - key: hbf-networkbindings
       label: NetworkBindings
-      link: "/{1}/{cluster}/{namespace}/api-table/netguard.sgroups.io/v1beta1/networkbindings?resources=/v1/namespaces"
+      link: "/{1}/{cluster}/{namespace}/api-table/netguard.sgroups.io/v1beta1/networkbindings?resources=/in-cloud.io/v1alpha1/xnamespaces"
     {{ end }}
     {{ if .items.addressgroupbindings }}
     - key: hbf-addressgroupbindings
       label: AddressGroupBindings
-      link: "/{1}/{cluster}/{namespace}/api-table/netguard.sgroups.io/v1beta1/addressgroupbindings?resources=/v1/namespaces"
+      link: "/{1}/{cluster}/{namespace}/api-table/netguard.sgroups.io/v1beta1/addressgroupbindings?resources=/in-cloud.io/v1alpha1/xnamespaces"
     {{ end }}
     {{ if .items.addressgroupportmappings }}
     - key: hbf-addressgroupportmappings
       label: AddressGroupPortMappings
-      link: "/{1}/{cluster}/{namespace}/api-table/netguard.sgroups.io/v1beta1/addressgroupportmappings?resources=/v1/namespaces"
+      link: "/{1}/{cluster}/{namespace}/api-table/netguard.sgroups.io/v1beta1/addressgroupportmappings?resources=/in-cloud.io/v1alpha1/xnamespaces"
     {{ end }}
     {{ with .extraItems }}
       {{ . | toYaml | nindent 4 }}
