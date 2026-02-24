@@ -106,7 +106,7 @@ spec:
     #         id: name-custom
     #         data:
     #           text: |
-    #             {reqsJsonPath[0]['.additionalReqsData.0.items[?(@.metadata.name=="{reqsJsonPath[0][".spec.hostRef.name"]}")].xIPList[*]']['-']}
+    #             {reqsJsonPath[0]['.additionalReqsData.0.items[?(@.{{ include "netguard.web-resources.namespace-selector-value-path" . }}=="{reqsJsonPath[0][".spec.hostRef.name"]}")].xIPList[*]']['-']}
 
     - jsonPath: .status.conditions[?(@.type=="Ready")].status
       name: Ready

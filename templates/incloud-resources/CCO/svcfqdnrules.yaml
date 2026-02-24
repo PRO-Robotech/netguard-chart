@@ -57,7 +57,7 @@ spec:
               id: meta-name-value
             {{ if .Values.webResources.displayNamespaceAlias }}
               text: |
-                {reqsJsonPath[0]['.additionalReqsData.0.items[?(@.metadata.name=="{reqsJsonPath[0][".metadata.namespace"]}")].metadata.labels.alias']['-']}/{reqsJsonPath[0]['.spec.serviceFrom.name']['-']}
+                {reqsJsonPath[0]['.additionalReqsData.0.items[?(@.{{ include "netguard.web-resources.namespace-selector-value-path" . }}=="{reqsJsonPath[0][".metadata.namespace"]}")].{{ include "netguard.web-resources.namespace-selector-label-path" . }}']['-']}/{reqsJsonPath[0]['.spec.serviceFrom.name']['-']}
             {{ else }}
               text: "{reqsJsonPath[0]['.metadata.namespace']['-']}/{reqsJsonPath[0]['.spec.serviceFrom.name']['-']}"
             {{ end }}
@@ -233,7 +233,7 @@ spec:
               id: meta-name-value
             {{ if .Values.webResources.displayNamespaceAlias }}
               text: |
-                {reqsJsonPath[0]['.additionalReqsData.0.items[?(@.metadata.name=="{reqsJsonPath[0][".metadata.namespace"]}")].metadata.labels.alias']['-']}/{reqsJsonPath[0]['.spec.serviceFrom.name']['-']}
+                {reqsJsonPath[0]['.additionalReqsData.0.items[?(@.{{ include "netguard.web-resources.namespace-selector-value-path" . }}=="{reqsJsonPath[0][".metadata.namespace"]}")].{{ include "netguard.web-resources.namespace-selector-label-path" . }}']['-']}/{reqsJsonPath[0]['.spec.serviceFrom.name']['-']}
             {{ else }}
               text: "{reqsJsonPath[0]['.metadata.namespace']['-']}/{reqsJsonPath[0]['.spec.serviceFrom.name']['-']}"
             {{ end }}
@@ -409,7 +409,7 @@ spec:
               id: meta-name-value
             {{ if .Values.webResources.displayNamespaceAlias }}
               text: |
-                {reqsJsonPath[0]['.additionalReqsData.0.items[?(@.metadata.name=="{reqsJsonPath[0][".metadata.namespace"]}")].metadata.labels.alias']['-']}/{reqsJsonPath[0]['.spec.serviceFrom.name']['-']}
+                {reqsJsonPath[0]['.additionalReqsData.0.items[?(@.{{ include "netguard.web-resources.namespace-selector-value-path" . }}=="{reqsJsonPath[0][".metadata.namespace"]}")].{{ include "netguard.web-resources.namespace-selector-label-path" . }}']['-']}/{reqsJsonPath[0]['.spec.serviceFrom.name']['-']}
             {{ else }}
               text: "{reqsJsonPath[0]['.metadata.namespace']['-']}/{reqsJsonPath[0]['.spec.serviceFrom.name']['-']}"
             {{ end }}
@@ -585,7 +585,7 @@ spec:
               id: meta-name-value
             {{ if .Values.webResources.displayNamespaceAlias }}
               text: |
-                {reqsJsonPath[0]['.additionalReqsData.0.items[?(@.metadata.name=="{reqsJsonPath[0][".metadata.namespace"]}")].metadata.labels.alias']['-']}/{reqsJsonPath[0]['.spec.serviceFrom.name']['-']}
+                {reqsJsonPath[0]['.additionalReqsData.0.items[?(@.{{ include "netguard.web-resources.namespace-selector-value-path" . }}=="{reqsJsonPath[0][".metadata.namespace"]}")].{{ include "netguard.web-resources.namespace-selector-label-path" . }}']['-']}/{reqsJsonPath[0]['.spec.serviceFrom.name']['-']}
             {{ else }}
               text: "{reqsJsonPath[0]['.metadata.namespace']['-']}/{reqsJsonPath[0]['.spec.serviceFrom.name']['-']}"
             {{ end }}

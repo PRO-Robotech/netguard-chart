@@ -57,7 +57,7 @@ spec:
               id: name-link
             {{ if .Values.webResources.displayNamespaceAlias }}
               text: |
-                {reqsJsonPath[0]['.additionalReqsData.0.items[?(@.metadata.name=="{reqsJsonPath[0][".metadata.namespace"]}")].metadata.labels.alias']['-']}
+                {reqsJsonPath[0]['.additionalReqsData.0.items[?(@.{{ include "netguard.web-resources.namespace-selector-value-path" . }}=="{reqsJsonPath[0][".metadata.namespace"]}")].{{ include "netguard.web-resources.namespace-selector-label-path" . }}']['-']}
             {{ else }}
               text: "{reqsJsonPath[0]['.metadata.namespace']['-']}"
             {{ end }}
@@ -124,7 +124,7 @@ spec:
                       id: name-link
                     {{ if .Values.webResources.displayNamespaceAlias }}
                       text: |
-                        {reqsJsonPath[0]['.additionalReqsData.0.items[?(@.metadata.name=="{reqsJsonPath[0][".spec.addressGroupRef.namespace"]}")].metadata.labels.alias']['-']}/{reqsJsonPath[0]['.spec.addressGroupRef.name']['-']}
+                        {reqsJsonPath[0]['.additionalReqsData.0.items[?(@.{{ include "netguard.web-resources.namespace-selector-value-path" . }}=="{reqsJsonPath[0][".spec.addressGroupRef.namespace"]}")].{{ include "netguard.web-resources.namespace-selector-label-path" . }}']['-']}/{reqsJsonPath[0]['.spec.addressGroupRef.name']['-']}
                     {{ else }}
                       text: "{reqsJsonPath[0]['.spec.addressGroupRef.namespace']['-']}/{reqsJsonPath[0]['.spec.addressGroupRef.name']['-']}"
                     {{ end }}
@@ -234,7 +234,7 @@ spec:
                       id: name-link
                     {{ if .Values.webResources.displayNamespaceAlias }}
                       text: |
-                        {reqsJsonPath[0]['.additionalReqsData.0.items[?(@.metadata.name=="{reqsJsonPath[0][".spec.addressGroupRef.namespace"]}")].metadata.labels.alias']['-']}/{reqsJsonPath[0]['.spec.addressGroupRef.name']['-']}
+                        {reqsJsonPath[0]['.additionalReqsData.0.items[?(@.{{ include "netguard.web-resources.namespace-selector-value-path" . }}=="{reqsJsonPath[0][".spec.addressGroupRef.namespace"]}")].{{ include "netguard.web-resources.namespace-selector-label-path" . }}']['-']}/{reqsJsonPath[0]['.spec.addressGroupRef.name']['-']}
                     {{ else }}
                       text: "{reqsJsonPath[0]['.spec.addressGroupRef.namespace']['-']}/{reqsJsonPath[0]['.spec.addressGroupRef.name']['-']}"
                     {{ end }}
@@ -344,7 +344,7 @@ spec:
                       id: name-link
                     {{ if .Values.webResources.displayNamespaceAlias }}
                       text: |
-                        {reqsJsonPath[0]['.additionalReqsData.0.items[?(@.metadata.name=="{reqsJsonPath[0][".spec.addressGroupRef.namespace"]}")].metadata.labels.alias']['-']}/{reqsJsonPath[0]['.spec.addressGroupRef.name']['-']}
+                        {reqsJsonPath[0]['.additionalReqsData.0.items[?(@.{{ include "netguard.web-resources.namespace-selector-value-path" . }}=="{reqsJsonPath[0][".spec.addressGroupRef.namespace"]}")].{{ include "netguard.web-resources.namespace-selector-label-path" . }}']['-']}/{reqsJsonPath[0]['.spec.addressGroupRef.name']['-']}
                     {{ else }}
                       text: "{reqsJsonPath[0]['.spec.addressGroupRef.namespace']['-']}/{reqsJsonPath[0]['.spec.addressGroupRef.name']['-']}"
                     {{ end }}
@@ -454,7 +454,7 @@ spec:
                       id: name-link
                     {{ if .Values.webResources.displayNamespaceAlias }}
                       text: |
-                        {reqsJsonPath[0]['.additionalReqsData.0.items[?(@.metadata.name=="{reqsJsonPath[0][".spec.addressGroupRef.namespace"]}")].metadata.labels.alias']['-']}/{reqsJsonPath[0]['.spec.addressGroupRef.name']['-']}
+                        {reqsJsonPath[0]['.additionalReqsData.0.items[?(@.{{ include "netguard.web-resources.namespace-selector-value-path" . }}=="{reqsJsonPath[0][".spec.addressGroupRef.namespace"]}")].{{ include "netguard.web-resources.namespace-selector-label-path" . }}']['-']}/{reqsJsonPath[0]['.spec.addressGroupRef.name']['-']}
                     {{ else }}
                       text: "{reqsJsonPath[0]['.spec.addressGroupRef.namespace']['-']}/{reqsJsonPath[0]['.spec.addressGroupRef.name']['-']}"
                     {{ end }}

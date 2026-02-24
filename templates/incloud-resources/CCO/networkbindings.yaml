@@ -57,7 +57,7 @@ spec:
               id: name-link
             {{ if .Values.webResources.displayNamespaceAlias }}
               text: |
-                {reqsJsonPath[0]['.additionalReqsData.0.items[?(@.metadata.name=="{reqsJsonPath[0][".metadata.namespace"]}")].metadata.labels.alias']['-']}
+                {reqsJsonPath[0]['.additionalReqsData.0.items[?(@.{{ include "netguard.web-resources.namespace-selector-value-path" . }}=="{reqsJsonPath[0][".metadata.namespace"]}")].{{ include "netguard.web-resources.namespace-selector-label-path" . }}']['-']}
             {{ else }}
               text: "{reqsJsonPath[0]['.metadata.namespace']['-']}"
             {{ end }}
