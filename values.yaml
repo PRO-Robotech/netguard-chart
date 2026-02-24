@@ -518,6 +518,8 @@ tls:
 webResources:
   enabled: true
   namespaceValueUri: /api/clusters/{cluster}/k8s/api/v1/namespaces
+  # namespaceResource: /{apiGroup}/{apiVersion}/{resource}, if apiGroup is empty, it will be ignored, for example: "/v1/namespaces"
+  namespaceResource: /v1/namespaces
   namespaceSelectorLabelPath:
     - metadata
     - name
